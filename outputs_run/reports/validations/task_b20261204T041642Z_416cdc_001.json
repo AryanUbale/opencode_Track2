@@ -1,0 +1,81 @@
+{
+  "validation_id": "val_1796357804_cde02472",
+  "task_id": "task_b20261204T041642Z_416cdc_001",
+  "verdict": "pass",
+  "checks": [
+    {
+      "name": "symbolic_ground_truth",
+      "passed": true,
+      "detail": "stored=YES; recomputed=YES"
+    },
+    {
+      "name": "image_integrity",
+      "passed": true,
+      "detail": "sha256=2669517a439144c5... expected=2669517a439144c5..."
+    },
+    {
+      "name": "image_decodable",
+      "passed": true,
+      "detail": "1600x1000 RGB PNG"
+    },
+    {
+      "name": "world_artifact_consistency",
+      "passed": true,
+      "detail": "embedded task world matches stored world artifact"
+    },
+    {
+      "name": "mutation_pixel_hash",
+      "passed": true,
+      "detail": "2669517a439144c5... -> 79aefd8224f83909..."
+    },
+    {
+      "name": "mutation_visual_delta",
+      "passed": true,
+      "detail": "0.073% of pixels changed (>0.02% required)"
+    },
+    {
+      "name": "mutation_region_localized",
+      "passed": true,
+      "detail": "1164 changed pixels around mutated valve V-01"
+    },
+    {
+      "name": "stale_answer_rejected",
+      "passed": true,
+      "detail": "stale YES -> mutated answer NO"
+    },
+    {
+      "name": "mutation_answer_changing",
+      "passed": true,
+      "detail": "YES is invalidated by flipping V-01 open -> closed"
+    }
+  ],
+  "mutation": {
+    "valve_id": "V-01",
+    "from_state": "open",
+    "to_state": "closed",
+    "description": "Flipped valve V-01 open -> closed; re-rendered and re-graded",
+    "sha256_before": "2669517a439144c54c0020f04dcca2fb78ed1606b5610a1e2afd2c714fc4859d",
+    "sha256_after": "79aefd8224f839097419c5aa6592eb83c682189d559cd3a37a6ef8c6c71c8bbb",
+    "pixels_changed_ratio": 0.000727,
+    "mutated_image_path": "mutants/task_b20261204T041642Z_416cdc_001_V-01_closed.png",
+    "mutated_image_url": "/artifacts/mutants/task_b20261204T041642Z_416cdc_001_V-01_closed.png",
+    "answer_before": {
+      "kind": "boolean",
+      "value": true,
+      "display": "YES"
+    },
+    "answer_after": {
+      "kind": "boolean",
+      "value": false,
+      "display": "NO"
+    },
+    "stale_answer_still_valid": false
+  },
+  "recomputed_answer": {
+    "kind": "boolean",
+    "value": true,
+    "display": "YES"
+  },
+  "duration_ms": 173.84,
+  "created_at": "2026-12-04T04:16:44.059371Z"
+}

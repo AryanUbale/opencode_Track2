@@ -1,0 +1,27 @@
+provider,model,mode,task_id,task_type,difficulty,predicted,ground_truth,error_category,error_label,latency_ms
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_003,fault_isolation,clean,V-06,V-01,fault_isolation_error,Fault isolation / valve identification error,255.85
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_004,conditional_counting,clean,4,3,off_by_one_count,Incident-edge counting error (off by one),255.52
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_009,conditional_counting,cluttered,1,3,counting_error,Incident-edge counting error,329.81
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_010,compliance_check,cluttered,S-03,S-02,compliance_mismatch,Compliance / instrument mapping error,250.31
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_011,flow_reachability,degraded_scan,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,343.36
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_013,fault_isolation,degraded_scan,V-09,V-05,fault_isolation_error,Fault isolation / valve identification error,434.18
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_015,compliance_check,degraded_scan,S-02,S-03,compliance_mismatch,Compliance / instrument mapping error,453.28
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_017,flow_reachability,clean,YES,NO,path_tracing_error,Multi-hop path tracing / reachability error,251.64
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_018,fault_isolation,clean,V-03,V-07,fault_isolation_error,Fault isolation / valve identification error,204.08
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_019,conditional_counting,clean,2,3,off_by_one_count,Incident-edge counting error (off by one),281.56
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_020,compliance_check,clean,S-02,S-01,compliance_mismatch,Compliance / instrument mapping error,185.76
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_021,flow_reachability,cluttered,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,264.21
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_023,fault_isolation,cluttered,V-04,V-01,fault_isolation_error,Fault isolation / valve identification error,324.76
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_025,compliance_check,cluttered,S-01,S-03,compliance_mismatch,Compliance / instrument mapping error,324.07
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_026,flow_reachability,degraded_scan,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,341.30
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_027,flow_reachability,degraded_scan,YES,NO,path_tracing_error,Multi-hop path tracing / reachability error,248.74
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_028,fault_isolation,degraded_scan,V-04,V-08,fault_isolation_error,Fault isolation / valve identification error,263.66
+offline,pid-sim-1.0,blind,task_b20261203T183739Z_1656a3_029,conditional_counting,degraded_scan,4,3,off_by_one_count,Incident-edge counting error (off by one),217.01
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_008,fault_isolation,cluttered,V-06,V-03,fault_isolation_error,Fault isolation / valve identification error,311.51
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_016,flow_reachability,clean,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,138.28
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_020,compliance_check,clean,S-02,S-01,compliance_mismatch,Compliance / instrument mapping error,188.71
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_021,flow_reachability,cluttered,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,329.46
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_025,compliance_check,cluttered,S-01,S-03,compliance_mismatch,Compliance / instrument mapping error,312.56
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_026,flow_reachability,degraded_scan,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,248.93
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_029,conditional_counting,degraded_scan,5,3,counting_error,Incident-edge counting error,343.19
+offline,pid-sim-1.0,vision,task_b20261203T183739Z_1656a3_030,compliance_check,degraded_scan,S-02,S-03,compliance_mismatch,Compliance / instrument mapping error,234.26

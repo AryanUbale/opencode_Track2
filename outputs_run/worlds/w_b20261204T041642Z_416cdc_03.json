@@ -1,0 +1,686 @@
+{
+  "world_id": "w_b20261204T041642Z_416cdc_03",
+  "seed": 25783,
+  "difficulty": "clean",
+  "canvas": {
+    "width": 1600,
+    "height": 1000
+  },
+  "nodes": [
+    {
+      "id": "P-01",
+      "kind": "pump",
+      "position": {
+        "x": 166.7,
+        "y": 244.99
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "P-02",
+      "kind": "pump",
+      "position": {
+        "x": 168.5,
+        "y": 653.62
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-01",
+      "kind": "valve",
+      "position": {
+        "x": 423.3,
+        "y": 235.88
+      },
+      "valve_state": "open",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-02",
+      "kind": "valve",
+      "position": {
+        "x": 958.0,
+        "y": 801.88
+      },
+      "valve_state": "open",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "J-01",
+      "kind": "junction",
+      "position": {
+        "x": 484.67,
+        "y": 489.6
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-03",
+      "kind": "valve",
+      "position": {
+        "x": 147.70724383913011,
+        "y": 795.8393497639298
+      },
+      "valve_state": "open",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-04",
+      "kind": "valve",
+      "position": {
+        "x": 106.24,
+        "y": 507.02
+      },
+      "valve_state": "closed",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "J-02",
+      "kind": "junction",
+      "position": {
+        "x": 801.76,
+        "y": 501.59
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-05",
+      "kind": "valve",
+      "position": {
+        "x": 531.51,
+        "y": 753.02
+      },
+      "valve_state": "open",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "J-03",
+      "kind": "junction",
+      "position": {
+        "x": 1101.37,
+        "y": 317.83
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-06",
+      "kind": "valve",
+      "position": {
+        "x": 1289.37,
+        "y": 533.67
+      },
+      "valve_state": "open",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "J-04",
+      "kind": "junction",
+      "position": {
+        "x": 1111.33,
+        "y": 675.26
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-07",
+      "kind": "valve",
+      "position": {
+        "x": 257.21,
+        "y": 459.83
+      },
+      "valve_state": "closed",
+      "orientation": "vertical",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "J-05",
+      "kind": "junction",
+      "position": {
+        "x": 1204.02,
+        "y": 494.11
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-08",
+      "kind": "valve",
+      "position": {
+        "x": 561.85,
+        "y": 305.6
+      },
+      "valve_state": "closed",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "T-01",
+      "kind": "tank",
+      "position": {
+        "x": 1453.97,
+        "y": 321.51
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "V-09",
+      "kind": "valve",
+      "position": {
+        "x": 132.42088726038847,
+        "y": 533.1153985461506
+      },
+      "valve_state": "open",
+      "orientation": "horizontal",
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "T-02",
+      "kind": "tank",
+      "position": {
+        "x": 1454.27,
+        "y": 671.68
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": null,
+      "instrument_type": null
+    },
+    {
+      "id": "S-01",
+      "kind": "sensor",
+      "position": {
+        "x": 898.8800000000001,
+        "y": 413.6
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": "E-016",
+      "instrument_type": "TT"
+    },
+    {
+      "id": "S-02",
+      "kind": "sensor",
+      "position": {
+        "x": 625.8754436301942,
+        "y": 641.1153985461506
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": "E-017",
+      "instrument_type": "PT"
+    },
+    {
+      "id": "S-03",
+      "kind": "sensor",
+      "position": {
+        "x": 278.45500000000004,
+        "y": 589.02
+      },
+      "valve_state": null,
+      "orientation": null,
+      "attached_edge_id": "E-007",
+      "instrument_type": "FT"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-001",
+      "source": "P-01",
+      "target": "V-01",
+      "route": [
+        {
+          "x": 204.7,
+          "y": 244.99
+        },
+        {
+          "x": 329.0,
+          "y": 244.99
+        },
+        {
+          "x": 329.0,
+          "y": 235.88
+        },
+        {
+          "x": 453.3,
+          "y": 235.88
+        }
+      ]
+    },
+    {
+      "id": "E-002",
+      "source": "V-01",
+      "target": "J-01",
+      "route": [
+        {
+          "x": 453.3,
+          "y": 235.88
+        },
+        {
+          "x": 472.985,
+          "y": 235.88
+        },
+        {
+          "x": 472.985,
+          "y": 489.6
+        },
+        {
+          "x": 492.67,
+          "y": 489.6
+        }
+      ]
+    },
+    {
+      "id": "E-003",
+      "source": "P-02",
+      "target": "V-02",
+      "route": [
+        {
+          "x": 206.5,
+          "y": 653.62
+        },
+        {
+          "x": 597.25,
+          "y": 653.62
+        },
+        {
+          "x": 597.25,
+          "y": 801.88
+        },
+        {
+          "x": 988.0,
+          "y": 801.88
+        }
+      ]
+    },
+    {
+      "id": "E-004",
+      "source": "V-02",
+      "target": "J-01",
+      "route": [
+        {
+          "x": 928.0,
+          "y": 801.88
+        },
+        {
+          "x": 430.67,
+          "y": 801.88
+        },
+        {
+          "x": 430.67,
+          "y": 489.6
+        },
+        {
+          "x": 476.67,
+          "y": 489.6
+        }
+      ]
+    },
+    {
+      "id": "E-005",
+      "source": "J-01",
+      "target": "V-03",
+      "route": [
+        {
+          "x": 476.67,
+          "y": 489.6
+        },
+        {
+          "x": 540.6700000000001,
+          "y": 489.6
+        },
+        {
+          "x": 540.6700000000001,
+          "y": 795.8393497639298
+        },
+        {
+          "x": 117.70724383913011,
+          "y": 795.8393497639298
+        }
+      ]
+    },
+    {
+      "id": "E-006",
+      "source": "V-03",
+      "target": "J-02",
+      "route": [
+        {
+          "x": 177.70724383913011,
+          "y": 795.8393497639298
+        },
+        {
+          "x": 745.76,
+          "y": 795.8393497639298
+        },
+        {
+          "x": 745.76,
+          "y": 501.59
+        },
+        {
+          "x": 809.76,
+          "y": 501.59
+        }
+      ]
+    },
+    {
+      "id": "E-007",
+      "source": "J-01",
+      "target": "V-04",
+      "route": [
+        {
+          "x": 476.67,
+          "y": 489.6
+        },
+        {
+          "x": 564.6700000000001,
+          "y": 489.6
+        },
+        {
+          "x": 564.6700000000001,
+          "y": 507.02
+        },
+        {
+          "x": 76.24,
+          "y": 507.02
+        }
+      ]
+    },
+    {
+      "id": "E-008",
+      "source": "V-04",
+      "target": "J-02",
+      "route": [
+        {
+          "x": 136.24,
+          "y": 507.02
+        },
+        {
+          "x": 721.76,
+          "y": 507.02
+        },
+        {
+          "x": 721.76,
+          "y": 501.59
+        },
+        {
+          "x": 809.76,
+          "y": 501.59
+        }
+      ]
+    },
+    {
+      "id": "E-009",
+      "source": "J-02",
+      "target": "V-05",
+      "route": [
+        {
+          "x": 793.76,
+          "y": 501.59
+        },
+        {
+          "x": 855.76,
+          "y": 501.59
+        },
+        {
+          "x": 855.76,
+          "y": 753.02
+        },
+        {
+          "x": 501.51,
+          "y": 753.02
+        }
+      ]
+    },
+    {
+      "id": "E-010",
+      "source": "V-05",
+      "target": "J-03",
+      "route": [
+        {
+          "x": 561.51,
+          "y": 753.02
+        },
+        {
+          "x": 1063.37,
+          "y": 753.02
+        },
+        {
+          "x": 1063.37,
+          "y": 317.83
+        },
+        {
+          "x": 1109.37,
+          "y": 317.83
+        }
+      ]
+    },
+    {
+      "id": "E-011",
+      "source": "J-02",
+      "target": "V-06",
+      "route": [
+        {
+          "x": 809.76,
+          "y": 501.59
+        },
+        {
+          "x": 891.76,
+          "y": 501.59
+        },
+        {
+          "x": 891.76,
+          "y": 533.67
+        },
+        {
+          "x": 1319.37,
+          "y": 533.67
+        }
+      ]
+    },
+    {
+      "id": "E-012",
+      "source": "V-06",
+      "target": "J-04",
+      "route": [
+        {
+          "x": 1259.37,
+          "y": 533.67
+        },
+        {
+          "x": 1057.33,
+          "y": 533.67
+        },
+        {
+          "x": 1057.33,
+          "y": 675.26
+        },
+        {
+          "x": 1103.33,
+          "y": 675.26
+        }
+      ]
+    },
+    {
+      "id": "E-013",
+      "source": "J-03",
+      "target": "V-07",
+      "route": [
+        {
+          "x": 1101.37,
+          "y": 325.83
+        },
+        {
+          "x": 1101.37,
+          "y": 377.83
+        },
+        {
+          "x": 257.21,
+          "y": 377.83
+        },
+        {
+          "x": 257.21,
+          "y": 489.83
+        }
+      ]
+    },
+    {
+      "id": "E-014",
+      "source": "V-07",
+      "target": "J-04",
+      "route": [
+        {
+          "x": 257.21,
+          "y": 489.83
+        },
+        {
+          "x": 257.21,
+          "y": 631.26
+        },
+        {
+          "x": 1111.33,
+          "y": 631.26
+        },
+        {
+          "x": 1111.33,
+          "y": 683.26
+        }
+      ]
+    },
+    {
+      "id": "E-015",
+      "source": "J-03",
+      "target": "V-08",
+      "route": [
+        {
+          "x": 1093.37,
+          "y": 317.83
+        },
+        {
+          "x": 1139.37,
+          "y": 317.83
+        },
+        {
+          "x": 1139.37,
+          "y": 305.6
+        },
+        {
+          "x": 531.85,
+          "y": 305.6
+        }
+      ]
+    },
+    {
+      "id": "E-016",
+      "source": "V-08",
+      "target": "T-01",
+      "route": [
+        {
+          "x": 591.85,
+          "y": 305.6
+        },
+        {
+          "x": 1049.91,
+          "y": 305.6
+        },
+        {
+          "x": 1049.91,
+          "y": 321.51
+        },
+        {
+          "x": 1507.97,
+          "y": 321.51
+        }
+      ]
+    },
+    {
+      "id": "E-017",
+      "source": "J-04",
+      "target": "V-09",
+      "route": [
+        {
+          "x": 1103.33,
+          "y": 675.26
+        },
+        {
+          "x": 1149.33,
+          "y": 675.26
+        },
+        {
+          "x": 1149.33,
+          "y": 533.1153985461506
+        },
+        {
+          "x": 102.42088726038847,
+          "y": 533.1153985461506
+        }
+      ]
+    },
+    {
+      "id": "E-018",
+      "source": "V-09",
+      "target": "T-02",
+      "route": [
+        {
+          "x": 162.42088726038847,
+          "y": 533.1153985461506
+        },
+        {
+          "x": 835.3454436301943,
+          "y": 533.1153985461506
+        },
+        {
+          "x": 835.3454436301943,
+          "y": 671.68
+        },
+        {
+          "x": 1508.27,
+          "y": 671.68
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-04T04:16:43.399183Z",
+  "metadata": {
+    "generator": "topology_feed_transfer",
+    "config": {},
+    "attempt": 0,
+    "topology_family": "feed_transfer"
+  }
+}

@@ -1,0 +1,14 @@
+provider,model,mode,task_id,task_type,difficulty,predicted,ground_truth,error_category,error_label,latency_ms
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_001,flow_reachability,degraded_scan,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,216.60
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_002,flow_reachability,degraded_scan,YES,NO,path_tracing_error,Multi-hop path tracing / reachability error,246.37
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_003,fault_isolation,degraded_scan,V-01,V-09,fault_isolation_error,Fault isolation / valve identification error,306.72
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_004,conditional_counting,degraded_scan,0,2,counting_error,Incident-edge counting error,321.66
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_006,flow_reachability,clean,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,267.72
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_007,flow_reachability,clean,YES,NO,path_tracing_error,Multi-hop path tracing / reachability error,159.80
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_008,fault_isolation,clean,V-03,V-09,fault_isolation_error,Fault isolation / valve identification error,204.46
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_010,compliance_check,clean,S-02,S-01,compliance_mismatch,Compliance / instrument mapping error,193.14
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_011,flow_reachability,cluttered,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,223.34
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_012,flow_reachability,cluttered,YES,NO,path_tracing_error,Multi-hop path tracing / reachability error,255.41
+offline,pid-sim-1.0,blind,task_b20261203T195205Z_fb8036_013,fault_isolation,cluttered,V-04,V-08,fault_isolation_error,Fault isolation / valve identification error,304.10
+offline,pid-sim-1.0,vision,task_b20261203T195205Z_fb8036_001,flow_reachability,degraded_scan,NO,YES,path_tracing_error,Multi-hop path tracing / reachability error,408.11
+offline,pid-sim-1.0,vision,task_b20261203T195205Z_fb8036_015,compliance_check,cluttered,S-02,S-01,compliance_mismatch,Compliance / instrument mapping error,327.17

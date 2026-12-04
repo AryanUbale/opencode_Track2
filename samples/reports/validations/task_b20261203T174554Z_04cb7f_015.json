@@ -1,0 +1,77 @@
+{
+  "validation_id": "val_1796319963_43c357a3",
+  "task_id": "task_b20261203T174554Z_04cb7f_015",
+  "verdict": "pass",
+  "checks": [
+    {
+      "name": "symbolic_ground_truth",
+      "passed": true,
+      "detail": "stored=S-03; recomputed=S-03"
+    },
+    {
+      "name": "image_integrity",
+      "passed": true,
+      "detail": "sha256=24c428a8d965cc68... expected=24c428a8d965cc68..."
+    },
+    {
+      "name": "image_decodable",
+      "passed": true,
+      "detail": "1600x1000 RGB PNG"
+    },
+    {
+      "name": "world_artifact_consistency",
+      "passed": true,
+      "detail": "embedded task world matches stored world artifact"
+    },
+    {
+      "name": "mutation_pixel_hash",
+      "passed": true,
+      "detail": "24c428a8d965cc68... -> 1b6056043c6f56a0..."
+    },
+    {
+      "name": "mutation_visual_delta",
+      "passed": true,
+      "detail": "0.082% of pixels changed (>0.02% required)"
+    },
+    {
+      "name": "mutation_region_localized",
+      "passed": true,
+      "detail": "1306 changed pixels around mutated valve V-05"
+    },
+    {
+      "name": "stale_answer_rejected",
+      "passed": true,
+      "detail": "stale S-03 -> mutated answer none"
+    },
+    {
+      "name": "mutation_answer_changing",
+      "passed": true,
+      "detail": "S-03 is invalidated by flipping V-05 closed -> open"
+    }
+  ],
+  "mutation": {
+    "valve_id": "V-05",
+    "from_state": "closed",
+    "to_state": "open",
+    "description": "Flipped valve V-05 closed -> open; re-rendered and re-graded",
+    "sha256_before": "24c428a8d965cc68621dd306c2e002ee3c877943681dd6ab91931722bb84692f",
+    "sha256_after": "1b6056043c6f56a0c4fff0cb12a1d7404cef4914fac117ea81155059f1644f74",
+    "pixels_changed_ratio": 0.000816,
+    "mutated_image_path": "mutants/task_b20261203T174554Z_04cb7f_015_V-05_open.png",
+    "mutated_image_url": "/artifacts/mutants/task_b20261203T174554Z_04cb7f_015_V-05_open.png",
+    "answer_before": {
+      "kind": "sensor_id",
+      "value": "S-03",
+      "display": "S-03"
+    },
+    "answer_after": null,
+    "stale_answer_still_valid": false
+  },
+  "recomputed_answer": {
+    "kind": "sensor_id",
+    "value": "S-03",
+    "display": "S-03"
+  },
+  "duration_ms": 847.59,
+  "created_at": "2026-12-03T17:46:03.418485Z"
+}

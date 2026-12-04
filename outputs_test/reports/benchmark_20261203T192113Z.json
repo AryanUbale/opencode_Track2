@@ -1,0 +1,1997 @@
+{
+  "report_version": "1.0",
+  "generated_at": "2026-12-03T19:21:13.361671+00:00",
+  "run": {
+    "batch_id": "b20261203T192101Z_15ca32",
+    "seed": 999,
+    "difficulty": "mixed",
+    "world_count": 3,
+    "task_count": 15
+  },
+  "validation": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "reports": [
+      {
+        "validation_id": "val_1796325663_1be670bc",
+        "task_id": "task_b20261203T192101Z_15ca32_001",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=YES; recomputed=YES"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=9103b6e864860c90... expected=9103b6e864860c90..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "9103b6e864860c90... -> 6d69547db8279d55..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "91.835% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "12719 changed pixels around mutated valve V-02"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale YES -> mutated answer NO"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "YES is invalidated by flipping V-02 open -> closed"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-02",
+          "from_state": "open",
+          "to_state": "closed",
+          "description": "Flipped valve V-02 open -> closed; re-rendered and re-graded",
+          "sha256_before": "9103b6e864860c904090e75693b38fcf9e9458c6018c06a4e77415b6ed608741",
+          "sha256_after": "6d69547db8279d55329904c72edf051e00be8cf14773c0c3e8f19de6419bbf17",
+          "pixels_changed_ratio": 0.918346,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_001_V-02_closed.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_001_V-02_closed.png",
+          "answer_before": {
+            "kind": "boolean",
+            "value": true,
+            "display": "YES"
+          },
+          "answer_after": {
+            "kind": "boolean",
+            "value": false,
+            "display": "NO"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "boolean",
+          "value": true,
+          "display": "YES"
+        },
+        "duration_ms": 1181.83,
+        "created_at": "2026-12-03T19:21:03.421952Z"
+      },
+      {
+        "validation_id": "val_1796325664_fe9b263a",
+        "task_id": "task_b20261203T192101Z_15ca32_002",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=NO; recomputed=NO"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=9103b6e864860c90... expected=9103b6e864860c90..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "9103b6e864860c90... -> 382266daf786e370..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "91.834% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "19059 changed pixels around mutated valve V-09"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale NO -> mutated answer YES"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "NO is invalidated by flipping V-09 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-09",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-09 closed -> open; re-rendered and re-graded",
+          "sha256_before": "9103b6e864860c904090e75693b38fcf9e9458c6018c06a4e77415b6ed608741",
+          "sha256_after": "382266daf786e370aeaf70b08a611c9a81584c9a384b6cdcae161fb4175a2ded",
+          "pixels_changed_ratio": 0.918344,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_002_V-09_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_002_V-09_open.png",
+          "answer_before": {
+            "kind": "boolean",
+            "value": false,
+            "display": "NO"
+          },
+          "answer_after": {
+            "kind": "boolean",
+            "value": true,
+            "display": "YES"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "boolean",
+          "value": false,
+          "display": "NO"
+        },
+        "duration_ms": 1178.52,
+        "created_at": "2026-12-03T19:21:04.616278Z"
+      },
+      {
+        "validation_id": "val_1796325665_49cf43f9",
+        "task_id": "task_b20261203T192101Z_15ca32_003",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=V-09; recomputed=V-09"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=9103b6e864860c90... expected=9103b6e864860c90..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "9103b6e864860c90... -> 382266daf786e370..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "91.834% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "19059 changed pixels around mutated valve V-09"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale V-09 -> mutated answer none"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "V-09 is invalidated by flipping V-09 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-09",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-09 closed -> open; re-rendered and re-graded",
+          "sha256_before": "9103b6e864860c904090e75693b38fcf9e9458c6018c06a4e77415b6ed608741",
+          "sha256_after": "382266daf786e370aeaf70b08a611c9a81584c9a384b6cdcae161fb4175a2ded",
+          "pixels_changed_ratio": 0.918344,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_003_V-09_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_003_V-09_open.png",
+          "answer_before": {
+            "kind": "valve_id",
+            "value": "V-09",
+            "display": "V-09"
+          },
+          "answer_after": null,
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "valve_id",
+          "value": "V-09",
+          "display": "V-09"
+        },
+        "duration_ms": 1144.22,
+        "created_at": "2026-12-03T19:21:05.771535Z"
+      },
+      {
+        "validation_id": "val_1796325666_cb493a26",
+        "task_id": "task_b20261203T192101Z_15ca32_004",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=2; recomputed=2"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=9103b6e864860c90... expected=9103b6e864860c90..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "9103b6e864860c90... -> 28bb56db266e0de7..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "91.840% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "19037 changed pixels around mutated valve V-06"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale 2 -> mutated answer 1"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "2 is invalidated by flipping V-06 open -> closed"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-06",
+          "from_state": "open",
+          "to_state": "closed",
+          "description": "Flipped valve V-06 open -> closed; re-rendered and re-graded",
+          "sha256_before": "9103b6e864860c904090e75693b38fcf9e9458c6018c06a4e77415b6ed608741",
+          "sha256_after": "28bb56db266e0de763d192a86e2176dfe6c1f2b8c4143016cec07eb2dc0ab961",
+          "pixels_changed_ratio": 0.918396,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_004_V-06_closed.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_004_V-06_closed.png",
+          "answer_before": {
+            "kind": "integer",
+            "value": 2,
+            "display": "2"
+          },
+          "answer_after": {
+            "kind": "integer",
+            "value": 1,
+            "display": "1"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "integer",
+          "value": 2,
+          "display": "2"
+        },
+        "duration_ms": 1190.7,
+        "created_at": "2026-12-03T19:21:06.976454Z"
+      },
+      {
+        "validation_id": "val_1796325668_f055000a",
+        "task_id": "task_b20261203T192101Z_15ca32_005",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=S-01; recomputed=S-01"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=9103b6e864860c90... expected=9103b6e864860c90..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "9103b6e864860c90... -> 382266daf786e370..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "91.834% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "19059 changed pixels around mutated valve V-09"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale S-01 -> mutated answer none"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "S-01 is invalidated by flipping V-09 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-09",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-09 closed -> open; re-rendered and re-graded",
+          "sha256_before": "9103b6e864860c904090e75693b38fcf9e9458c6018c06a4e77415b6ed608741",
+          "sha256_after": "382266daf786e370aeaf70b08a611c9a81584c9a384b6cdcae161fb4175a2ded",
+          "pixels_changed_ratio": 0.918344,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_005_V-09_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_005_V-09_open.png",
+          "answer_before": {
+            "kind": "sensor_id",
+            "value": "S-01",
+            "display": "S-01"
+          },
+          "answer_after": null,
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "sensor_id",
+          "value": "S-01",
+          "display": "S-01"
+        },
+        "duration_ms": 1251.17,
+        "created_at": "2026-12-03T19:21:08.239616Z"
+      },
+      {
+        "validation_id": "val_1796325668_1bc85258",
+        "task_id": "task_b20261203T192101Z_15ca32_006",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=YES; recomputed=YES"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=395ad764c9c00d64... expected=395ad764c9c00d64..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "395ad764c9c00d64... -> 7e315464185aff3e..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "0.073% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "1165 changed pixels around mutated valve V-02"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale YES -> mutated answer NO"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "YES is invalidated by flipping V-02 open -> closed"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-02",
+          "from_state": "open",
+          "to_state": "closed",
+          "description": "Flipped valve V-02 open -> closed; re-rendered and re-graded",
+          "sha256_before": "395ad764c9c00d64a8c0f0b3ae7073dbd04b2dadd5e261f0c1742ae2b132894b",
+          "sha256_after": "7e315464185aff3ef232722ca0671b997fadb3f03942b881c2d7b684ab32b989",
+          "pixels_changed_ratio": 0.000728,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_006_V-02_closed.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_006_V-02_closed.png",
+          "answer_before": {
+            "kind": "boolean",
+            "value": true,
+            "display": "YES"
+          },
+          "answer_after": {
+            "kind": "boolean",
+            "value": false,
+            "display": "NO"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "boolean",
+          "value": true,
+          "display": "YES"
+        },
+        "duration_ms": 263.03,
+        "created_at": "2026-12-03T19:21:08.511944Z"
+      },
+      {
+        "validation_id": "val_1796325668_088a8759",
+        "task_id": "task_b20261203T192101Z_15ca32_007",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=NO; recomputed=NO"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=395ad764c9c00d64... expected=395ad764c9c00d64..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "395ad764c9c00d64... -> e35045abf0fdbb68..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "0.073% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "1164 changed pixels around mutated valve V-09"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale NO -> mutated answer YES"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "NO is invalidated by flipping V-09 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-09",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-09 closed -> open; re-rendered and re-graded",
+          "sha256_before": "395ad764c9c00d64a8c0f0b3ae7073dbd04b2dadd5e261f0c1742ae2b132894b",
+          "sha256_after": "e35045abf0fdbb683225c41bd219d43b1e3b434d04e27f3822d592da2cee576c",
+          "pixels_changed_ratio": 0.000727,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_007_V-09_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_007_V-09_open.png",
+          "answer_before": {
+            "kind": "boolean",
+            "value": false,
+            "display": "NO"
+          },
+          "answer_after": {
+            "kind": "boolean",
+            "value": true,
+            "display": "YES"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "boolean",
+          "value": false,
+          "display": "NO"
+        },
+        "duration_ms": 241.21,
+        "created_at": "2026-12-03T19:21:08.764675Z"
+      },
+      {
+        "validation_id": "val_1796325669_54115477",
+        "task_id": "task_b20261203T192101Z_15ca32_008",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=V-09; recomputed=V-09"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=395ad764c9c00d64... expected=395ad764c9c00d64..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "395ad764c9c00d64... -> e35045abf0fdbb68..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "0.073% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "1164 changed pixels around mutated valve V-09"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale V-09 -> mutated answer none"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "V-09 is invalidated by flipping V-09 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-09",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-09 closed -> open; re-rendered and re-graded",
+          "sha256_before": "395ad764c9c00d64a8c0f0b3ae7073dbd04b2dadd5e261f0c1742ae2b132894b",
+          "sha256_after": "e35045abf0fdbb683225c41bd219d43b1e3b434d04e27f3822d592da2cee576c",
+          "pixels_changed_ratio": 0.000727,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_008_V-09_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_008_V-09_open.png",
+          "answer_before": {
+            "kind": "valve_id",
+            "value": "V-09",
+            "display": "V-09"
+          },
+          "answer_after": null,
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "valve_id",
+          "value": "V-09",
+          "display": "V-09"
+        },
+        "duration_ms": 249.19,
+        "created_at": "2026-12-03T19:21:09.025434Z"
+      },
+      {
+        "validation_id": "val_1796325669_452909d4",
+        "task_id": "task_b20261203T192101Z_15ca32_009",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=3; recomputed=3"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=395ad764c9c00d64... expected=395ad764c9c00d64..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "395ad764c9c00d64... -> fdd777ceaaeee0b4..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "0.071% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "1141 changed pixels around mutated valve V-01"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale 3 -> mutated answer 2"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "3 is invalidated by flipping V-01 open -> closed"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-01",
+          "from_state": "open",
+          "to_state": "closed",
+          "description": "Flipped valve V-01 open -> closed; re-rendered and re-graded",
+          "sha256_before": "395ad764c9c00d64a8c0f0b3ae7073dbd04b2dadd5e261f0c1742ae2b132894b",
+          "sha256_after": "fdd777ceaaeee0b4bc9bafc7909a50ef5bdd7c530894c0e99ab87069336965a8",
+          "pixels_changed_ratio": 0.000713,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_009_V-01_closed.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_009_V-01_closed.png",
+          "answer_before": {
+            "kind": "integer",
+            "value": 3,
+            "display": "3"
+          },
+          "answer_after": {
+            "kind": "integer",
+            "value": 2,
+            "display": "2"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "integer",
+          "value": 3,
+          "display": "3"
+        },
+        "duration_ms": 242.01,
+        "created_at": "2026-12-03T19:21:09.276467Z"
+      },
+      {
+        "validation_id": "val_1796325669_ad9226f7",
+        "task_id": "task_b20261203T192101Z_15ca32_010",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=S-01; recomputed=S-01"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=395ad764c9c00d64... expected=395ad764c9c00d64..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "395ad764c9c00d64... -> e35045abf0fdbb68..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "0.073% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "1164 changed pixels around mutated valve V-09"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale S-01 -> mutated answer none"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "S-01 is invalidated by flipping V-09 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-09",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-09 closed -> open; re-rendered and re-graded",
+          "sha256_before": "395ad764c9c00d64a8c0f0b3ae7073dbd04b2dadd5e261f0c1742ae2b132894b",
+          "sha256_after": "e35045abf0fdbb683225c41bd219d43b1e3b434d04e27f3822d592da2cee576c",
+          "pixels_changed_ratio": 0.000727,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_010_V-09_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_010_V-09_open.png",
+          "answer_before": {
+            "kind": "sensor_id",
+            "value": "S-01",
+            "display": "S-01"
+          },
+          "answer_after": null,
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "sensor_id",
+          "value": "S-01",
+          "display": "S-01"
+        },
+        "duration_ms": 227.34,
+        "created_at": "2026-12-03T19:21:09.513147Z"
+      },
+      {
+        "validation_id": "val_1796325669_beadcb01",
+        "task_id": "task_b20261203T192101Z_15ca32_011",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=YES; recomputed=YES"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=ae83f22b0b9eeb2a... expected=ae83f22b0b9eeb2a..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "ae83f22b0b9eeb2a... -> efdc6c44db534ed3..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "3.504% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "1795 changed pixels around mutated valve V-02"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale YES -> mutated answer NO"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "YES is invalidated by flipping V-02 open -> closed"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-02",
+          "from_state": "open",
+          "to_state": "closed",
+          "description": "Flipped valve V-02 open -> closed; re-rendered and re-graded",
+          "sha256_before": "ae83f22b0b9eeb2a2fd65d89cc80b188f15a764e6d0ae4b7b310fd4201acfb01",
+          "sha256_after": "efdc6c44db534ed36baa522be9e76213c0fdb27328f91034e565c1e670cc8e78",
+          "pixels_changed_ratio": 0.035041,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_011_V-02_closed.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_011_V-02_closed.png",
+          "answer_before": {
+            "kind": "boolean",
+            "value": true,
+            "display": "YES"
+          },
+          "answer_after": {
+            "kind": "boolean",
+            "value": false,
+            "display": "NO"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "boolean",
+          "value": true,
+          "display": "YES"
+        },
+        "duration_ms": 277.94,
+        "created_at": "2026-12-03T19:21:09.802282Z"
+      },
+      {
+        "validation_id": "val_1796325670_6eb52406",
+        "task_id": "task_b20261203T192101Z_15ca32_012",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=NO; recomputed=NO"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=ae83f22b0b9eeb2a... expected=ae83f22b0b9eeb2a..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "ae83f22b0b9eeb2a... -> 8da146f56fbc3a7f..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "3.504% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "2028 changed pixels around mutated valve V-08"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale NO -> mutated answer YES"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "NO is invalidated by flipping V-08 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-08",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-08 closed -> open; re-rendered and re-graded",
+          "sha256_before": "ae83f22b0b9eeb2a2fd65d89cc80b188f15a764e6d0ae4b7b310fd4201acfb01",
+          "sha256_after": "8da146f56fbc3a7fa3cd006c473e815ca5a03787ce32147b94456348ec99dae8",
+          "pixels_changed_ratio": 0.035042,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_012_V-08_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_012_V-08_open.png",
+          "answer_before": {
+            "kind": "boolean",
+            "value": false,
+            "display": "NO"
+          },
+          "answer_after": {
+            "kind": "boolean",
+            "value": true,
+            "display": "YES"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "boolean",
+          "value": false,
+          "display": "NO"
+        },
+        "duration_ms": 302.34,
+        "created_at": "2026-12-03T19:21:10.114903Z"
+      },
+      {
+        "validation_id": "val_1796325670_51ad7f35",
+        "task_id": "task_b20261203T192101Z_15ca32_013",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=V-08; recomputed=V-08"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=ae83f22b0b9eeb2a... expected=ae83f22b0b9eeb2a..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "ae83f22b0b9eeb2a... -> 8da146f56fbc3a7f..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "3.504% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "2028 changed pixels around mutated valve V-08"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale V-08 -> mutated answer none"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "V-08 is invalidated by flipping V-08 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-08",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-08 closed -> open; re-rendered and re-graded",
+          "sha256_before": "ae83f22b0b9eeb2a2fd65d89cc80b188f15a764e6d0ae4b7b310fd4201acfb01",
+          "sha256_after": "8da146f56fbc3a7fa3cd006c473e815ca5a03787ce32147b94456348ec99dae8",
+          "pixels_changed_ratio": 0.035042,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_013_V-08_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_013_V-08_open.png",
+          "answer_before": {
+            "kind": "valve_id",
+            "value": "V-08",
+            "display": "V-08"
+          },
+          "answer_after": null,
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "valve_id",
+          "value": "V-08",
+          "display": "V-08"
+        },
+        "duration_ms": 341.76,
+        "created_at": "2026-12-03T19:21:10.469152Z"
+      },
+      {
+        "validation_id": "val_1796325670_39f92a89",
+        "task_id": "task_b20261203T192101Z_15ca32_014",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=3; recomputed=3"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=ae83f22b0b9eeb2a... expected=ae83f22b0b9eeb2a..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "ae83f22b0b9eeb2a... -> b29e94ddbf0b5671..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "3.503% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "2001 changed pixels around mutated valve V-03"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale 3 -> mutated answer 2"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "3 is invalidated by flipping V-03 open -> closed"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-03",
+          "from_state": "open",
+          "to_state": "closed",
+          "description": "Flipped valve V-03 open -> closed; re-rendered and re-graded",
+          "sha256_before": "ae83f22b0b9eeb2a2fd65d89cc80b188f15a764e6d0ae4b7b310fd4201acfb01",
+          "sha256_after": "b29e94ddbf0b56710344982a1005a849560d05151a5b0d7d91056bd7d30eee87",
+          "pixels_changed_ratio": 0.035027,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_014_V-03_closed.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_014_V-03_closed.png",
+          "answer_before": {
+            "kind": "integer",
+            "value": 3,
+            "display": "3"
+          },
+          "answer_after": {
+            "kind": "integer",
+            "value": 2,
+            "display": "2"
+          },
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "integer",
+          "value": 3,
+          "display": "3"
+        },
+        "duration_ms": 300.49,
+        "created_at": "2026-12-03T19:21:10.780061Z"
+      },
+      {
+        "validation_id": "val_1796325671_62e4cadd",
+        "task_id": "task_b20261203T192101Z_15ca32_015",
+        "verdict": "pass",
+        "checks": [
+          {
+            "name": "symbolic_ground_truth",
+            "passed": true,
+            "detail": "stored=S-01; recomputed=S-01"
+          },
+          {
+            "name": "image_integrity",
+            "passed": true,
+            "detail": "sha256=ae83f22b0b9eeb2a... expected=ae83f22b0b9eeb2a..."
+          },
+          {
+            "name": "image_decodable",
+            "passed": true,
+            "detail": "1600x1000 RGB PNG"
+          },
+          {
+            "name": "world_artifact_consistency",
+            "passed": true,
+            "detail": "embedded task world matches stored world artifact"
+          },
+          {
+            "name": "mutation_pixel_hash",
+            "passed": true,
+            "detail": "ae83f22b0b9eeb2a... -> 8da146f56fbc3a7f..."
+          },
+          {
+            "name": "mutation_visual_delta",
+            "passed": true,
+            "detail": "3.504% of pixels changed (>0.02% required)"
+          },
+          {
+            "name": "mutation_region_localized",
+            "passed": true,
+            "detail": "2028 changed pixels around mutated valve V-08"
+          },
+          {
+            "name": "stale_answer_rejected",
+            "passed": true,
+            "detail": "stale S-01 -> mutated answer none"
+          },
+          {
+            "name": "mutation_answer_changing",
+            "passed": true,
+            "detail": "S-01 is invalidated by flipping V-08 closed -> open"
+          }
+        ],
+        "mutation": {
+          "valve_id": "V-08",
+          "from_state": "closed",
+          "to_state": "open",
+          "description": "Flipped valve V-08 closed -> open; re-rendered and re-graded",
+          "sha256_before": "ae83f22b0b9eeb2a2fd65d89cc80b188f15a764e6d0ae4b7b310fd4201acfb01",
+          "sha256_after": "8da146f56fbc3a7fa3cd006c473e815ca5a03787ce32147b94456348ec99dae8",
+          "pixels_changed_ratio": 0.035042,
+          "mutated_image_path": "mutants/task_b20261203T192101Z_15ca32_015_V-08_open.png",
+          "mutated_image_url": "/artifacts/mutants/task_b20261203T192101Z_15ca32_015_V-08_open.png",
+          "answer_before": {
+            "kind": "sensor_id",
+            "value": "S-01",
+            "display": "S-01"
+          },
+          "answer_after": null,
+          "stale_answer_still_valid": false
+        },
+        "recomputed_answer": {
+          "kind": "sensor_id",
+          "value": "S-01",
+          "display": "S-01"
+        },
+        "duration_ms": 274.4,
+        "created_at": "2026-12-03T19:21:11.066005Z"
+      }
+    ]
+  },
+  "evaluations": [
+    {
+      "provider": "offline",
+      "model": "pid-sim-1.0",
+      "mode": "blind",
+      "summary": {
+        "total": 15,
+        "evaluated": 15,
+        "correct": 4,
+        "errored": 0,
+        "accuracy": 0.2667,
+        "avg_latency_ms": 276.63,
+        "by_mode": [
+          {
+            "key": "blind",
+            "total": 15,
+            "evaluated": 15,
+            "correct": 4,
+            "errored": 0,
+            "accuracy": 0.2667
+          }
+        ],
+        "by_difficulty": [
+          {
+            "key": "clean",
+            "total": 5,
+            "evaluated": 5,
+            "correct": 1,
+            "errored": 0,
+            "accuracy": 0.2
+          },
+          {
+            "key": "cluttered",
+            "total": 5,
+            "evaluated": 5,
+            "correct": 2,
+            "errored": 0,
+            "accuracy": 0.4
+          },
+          {
+            "key": "degraded_scan",
+            "total": 5,
+            "evaluated": 5,
+            "correct": 1,
+            "errored": 0,
+            "accuracy": 0.2
+          }
+        ],
+        "by_task_type": [
+          {
+            "key": "compliance_check",
+            "total": 3,
+            "evaluated": 3,
+            "correct": 1,
+            "errored": 0,
+            "accuracy": 0.3333
+          },
+          {
+            "key": "conditional_counting",
+            "total": 3,
+            "evaluated": 3,
+            "correct": 0,
+            "errored": 0,
+            "accuracy": 0.0
+          },
+          {
+            "key": "fault_isolation",
+            "total": 3,
+            "evaluated": 3,
+            "correct": 1,
+            "errored": 0,
+            "accuracy": 0.3333
+          },
+          {
+            "key": "flow_reachability",
+            "total": 6,
+            "evaluated": 6,
+            "correct": 2,
+            "errored": 0,
+            "accuracy": 0.3333
+          }
+        ]
+      },
+      "warnings": [
+        "Offline Simulator results are heuristic and illustrative; they are not a real frontier-model benchmark."
+      ],
+      "results": [
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_001",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_001",
+          "task_type": "flow_reachability",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: NO",
+          "extracted_answer": "NO",
+          "ground_truth_display": "YES",
+          "correct": false,
+          "error_type": "path_tracing_error",
+          "error_message": null,
+          "latency_ms": 357.49,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.440182Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_002",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_002",
+          "task_type": "flow_reachability",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: NO",
+          "extracted_answer": "NO",
+          "ground_truth_display": "NO",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 417.62,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.500157Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_003",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_003",
+          "task_type": "fault_isolation",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: V-02",
+          "extracted_answer": "V-02",
+          "ground_truth_display": "V-09",
+          "correct": false,
+          "error_type": "fault_isolation_error",
+          "error_message": null,
+          "latency_ms": 464.2,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.547712Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_004",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_004",
+          "task_type": "conditional_counting",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: 3",
+          "extracted_answer": "3",
+          "ground_truth_display": "2",
+          "correct": false,
+          "error_type": "off_by_one_count",
+          "error_message": null,
+          "latency_ms": 324.01,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.407272Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_005",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_005",
+          "task_type": "compliance_check",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: S-02",
+          "extracted_answer": "S-02",
+          "ground_truth_display": "S-01",
+          "correct": false,
+          "error_type": "compliance_mismatch",
+          "error_message": null,
+          "latency_ms": 341.57,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.749640Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_006",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_006",
+          "task_type": "flow_reachability",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: YES",
+          "extracted_answer": "YES",
+          "ground_truth_display": "YES",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 214.49,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.656527Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_007",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_007",
+          "task_type": "flow_reachability",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: YES",
+          "extracted_answer": "YES",
+          "ground_truth_display": "NO",
+          "correct": false,
+          "error_type": "path_tracing_error",
+          "error_message": null,
+          "latency_ms": 140.33,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.641337Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_008",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_008",
+          "task_type": "fault_isolation",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: V-02",
+          "extracted_answer": "V-02",
+          "ground_truth_display": "V-09",
+          "correct": false,
+          "error_type": "fault_isolation_error",
+          "error_message": null,
+          "latency_ms": 215.83,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.764952Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_009",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_009",
+          "task_type": "conditional_counting",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: 2",
+          "extracted_answer": "2",
+          "ground_truth_display": "3",
+          "correct": false,
+          "error_type": "off_by_one_count",
+          "error_message": null,
+          "latency_ms": 276.61,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.918400Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_010",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_010",
+          "task_type": "compliance_check",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: S-03",
+          "extracted_answer": "S-03",
+          "ground_truth_display": "S-01",
+          "correct": false,
+          "error_type": "compliance_mismatch",
+          "error_message": null,
+          "latency_ms": 169.38,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:11.826658Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_011",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_011",
+          "task_type": "flow_reachability",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: NO",
+          "extracted_answer": "NO",
+          "ground_truth_display": "YES",
+          "correct": false,
+          "error_type": "path_tracing_error",
+          "error_message": null,
+          "latency_ms": 356.76,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.107311Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_012",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_012",
+          "task_type": "flow_reachability",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: YES",
+          "extracted_answer": "YES",
+          "ground_truth_display": "NO",
+          "correct": false,
+          "error_type": "path_tracing_error",
+          "error_message": null,
+          "latency_ms": 294.43,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.060257Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_013",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_013",
+          "task_type": "fault_isolation",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: V-08",
+          "extracted_answer": "V-08",
+          "ground_truth_display": "V-08",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 216.77,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.045255Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_014",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_014",
+          "task_type": "conditional_counting",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: 1",
+          "extracted_answer": "1",
+          "ground_truth_display": "3",
+          "correct": false,
+          "error_type": "counting_error",
+          "error_message": null,
+          "latency_ms": 187.74,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.106810Z"
+        },
+        {
+          "eval_id": "eval_20261203T192111Z_a30ec3_015",
+          "evaluation_batch_id": "eval_20261203T192111Z_a30ec3",
+          "task_id": "task_b20261203T192101Z_15ca32_015",
+          "task_type": "compliance_check",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "blind",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nBlind text-only baseline: the drawing is unavailable, so valve states, junction adjacency and instrument attachments cannot be observed. I cannot verify any route visually; using prior knowledge of redundant process designs, my best guess is below.\n\nFINAL ANSWER: S-01",
+          "extracted_answer": "S-01",
+          "ground_truth_display": "S-01",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 172.25,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.218310Z"
+        }
+      ]
+    },
+    {
+      "provider": "offline",
+      "model": "pid-sim-1.0",
+      "mode": "vision",
+      "summary": {
+        "total": 15,
+        "evaluated": 15,
+        "correct": 11,
+        "errored": 0,
+        "accuracy": 0.7333,
+        "avg_latency_ms": 248.9,
+        "by_mode": [
+          {
+            "key": "vision",
+            "total": 15,
+            "evaluated": 15,
+            "correct": 11,
+            "errored": 0,
+            "accuracy": 0.7333
+          }
+        ],
+        "by_difficulty": [
+          {
+            "key": "clean",
+            "total": 5,
+            "evaluated": 5,
+            "correct": 5,
+            "errored": 0,
+            "accuracy": 1.0
+          },
+          {
+            "key": "cluttered",
+            "total": 5,
+            "evaluated": 5,
+            "correct": 3,
+            "errored": 0,
+            "accuracy": 0.6
+          },
+          {
+            "key": "degraded_scan",
+            "total": 5,
+            "evaluated": 5,
+            "correct": 3,
+            "errored": 0,
+            "accuracy": 0.6
+          }
+        ],
+        "by_task_type": [
+          {
+            "key": "compliance_check",
+            "total": 3,
+            "evaluated": 3,
+            "correct": 2,
+            "errored": 0,
+            "accuracy": 0.6667
+          },
+          {
+            "key": "conditional_counting",
+            "total": 3,
+            "evaluated": 3,
+            "correct": 3,
+            "errored": 0,
+            "accuracy": 1.0
+          },
+          {
+            "key": "fault_isolation",
+            "total": 3,
+            "evaluated": 3,
+            "correct": 2,
+            "errored": 0,
+            "accuracy": 0.6667
+          },
+          {
+            "key": "flow_reachability",
+            "total": 6,
+            "evaluated": 6,
+            "correct": 4,
+            "errored": 0,
+            "accuracy": 0.6667
+          }
+        ]
+      },
+      "warnings": [
+        "Offline Simulator results are heuristic and illustrative; they are not a real frontier-model benchmark."
+      ],
+      "results": [
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_001",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_001",
+          "task_type": "flow_reachability",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI followed the dark orthogonal pipe runs from the source pump, admitting flow only through green bow-tie valves. I did not treat crossing pipes without a junction dot as connected. At least one fully open route reaches the target tank.\n\nFINAL ANSWER: YES",
+          "extracted_answer": "YES",
+          "ground_truth_display": "YES",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 284.09,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.541226Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_002",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_002",
+          "task_type": "flow_reachability",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI followed the dark orthogonal pipe runs from the source pump, admitting flow only through green bow-tie valves. I did not treat crossing pipes without a junction dot as connected. At least one fully open route reaches the target tank.\n\nFINAL ANSWER: NO",
+          "extracted_answer": "NO",
+          "ground_truth_display": "NO",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 255.31,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.514075Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_003",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_003",
+          "task_type": "fault_isolation",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI identified a nearby closed valve on the branch serving the tank instead of verifying that the selected valve lies on every route.\n\nFINAL ANSWER: V-01",
+          "extracted_answer": "V-01",
+          "ground_truth_display": "V-09",
+          "correct": false,
+          "error_type": "fault_isolation_error",
+          "error_message": null,
+          "latency_ms": 222.02,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.482287Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_004",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_004",
+          "task_type": "conditional_counting",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI inspected every pipe segment touching the junction dot and counted only the adjacent valve symbols whose fill is green (OPEN). Red barred valves and non-valve symbols were excluded.\n\nFINAL ANSWER: 2",
+          "extracted_answer": "2",
+          "ground_truth_display": "2",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 252.67,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.513077Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_005",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_005",
+          "task_type": "compliance_check",
+          "difficulty": "degraded_scan",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI matched the instrument to the nearest closed valve symbol rather than to the pipe segment that terminates at that valve.\n\nFINAL ANSWER: S-03",
+          "extracted_answer": "S-03",
+          "ground_truth_display": "S-01",
+          "correct": false,
+          "error_type": "compliance_mismatch",
+          "error_message": null,
+          "latency_ms": 263.47,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.746698Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_006",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_006",
+          "task_type": "flow_reachability",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI followed the dark orthogonal pipe runs from the source pump, admitting flow only through green bow-tie valves. I did not treat crossing pipes without a junction dot as connected. At least one fully open route reaches the target tank.\n\nFINAL ANSWER: YES",
+          "extracted_answer": "YES",
+          "ground_truth_display": "YES",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 185.26,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.699863Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_007",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_007",
+          "task_type": "flow_reachability",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI followed the dark orthogonal pipe runs from the source pump, admitting flow only through green bow-tie valves. I did not treat crossing pipes without a junction dot as connected. At least one fully open route reaches the target tank.\n\nFINAL ANSWER: NO",
+          "extracted_answer": "NO",
+          "ground_truth_display": "NO",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 184.01,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.699609Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_008",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_008",
+          "task_type": "fault_isolation",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI enumerated the routes to the target tank and looked for the red barred valve that sits on every route. Opening the bypass route is not possible because the cross-tie or parallel branch has its own closed isolation state; one common closed valve remains.\n\nFINAL ANSWER: V-09",
+          "extracted_answer": "V-09",
+          "ground_truth_display": "V-09",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 220.61,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.763371Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_009",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_009",
+          "task_type": "conditional_counting",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI inspected every pipe segment touching the junction dot and counted only the adjacent valve symbols whose fill is green (OPEN). Red barred valves and non-valve symbols were excluded.\n\nFINAL ANSWER: 3",
+          "extracted_answer": "3",
+          "ground_truth_display": "3",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 204.08,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.904783Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_010",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_010",
+          "task_type": "compliance_check",
+          "difficulty": "clean",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI located each instrument bubble and followed its dashed leader to the pipe segment. I then inspected the valve terminating that segment and selected the instrument whose segment ends at a red barred valve.\n\nFINAL ANSWER: S-01",
+          "extracted_answer": "S-01",
+          "ground_truth_display": "S-01",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 219.48,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:12.920063Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_011",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_011",
+          "task_type": "flow_reachability",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI found a promising route but stopped at the first red valve, or treated a crossing line as a connection, which changed my final reachability judgement.\n\nFINAL ANSWER: NO",
+          "extracted_answer": "NO",
+          "ground_truth_display": "YES",
+          "correct": false,
+          "error_type": "path_tracing_error",
+          "error_message": null,
+          "latency_ms": 280.32,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:13.028089Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_012",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_012",
+          "task_type": "flow_reachability",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI found a promising route but stopped at the first red valve, or treated a crossing line as a connection, which changed my final reachability judgement.\n\nFINAL ANSWER: YES",
+          "extracted_answer": "YES",
+          "ground_truth_display": "NO",
+          "correct": false,
+          "error_type": "path_tracing_error",
+          "error_message": null,
+          "latency_ms": 248.37,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:13.012669Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_013",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_013",
+          "task_type": "fault_isolation",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI enumerated the routes to the target tank and looked for the red barred valve that sits on every route. Opening the bypass route is not possible because the cross-tie or parallel branch has its own closed isolation state; one common closed valve remains.\n\nFINAL ANSWER: V-08",
+          "extracted_answer": "V-08",
+          "ground_truth_display": "V-08",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 261.13,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:13.167541Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_014",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_014",
+          "task_type": "conditional_counting",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI inspected every pipe segment touching the junction dot and counted only the adjacent valve symbols whose fill is green (OPEN). Red barred valves and non-valve symbols were excluded.\n\nFINAL ANSWER: 3",
+          "extracted_answer": "3",
+          "ground_truth_display": "3",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 340.79,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:13.261496Z"
+        },
+        {
+          "eval_id": "eval_20261203T192112Z_81dc9a_015",
+          "evaluation_batch_id": "eval_20261203T192112Z_81dc9a",
+          "task_id": "task_b20261203T192101Z_15ca32_015",
+          "task_type": "compliance_check",
+          "difficulty": "cluttered",
+          "provider": "offline",
+          "model": "pid-sim-1.0",
+          "mode": "vision",
+          "status": "ok",
+          "predicted_raw": "REASONING:\nI located each instrument bubble and followed its dashed leader to the pipe segment. I then inspected the valve terminating that segment and selected the instrument whose segment ends at a red barred valve.\n\nFINAL ANSWER: S-01",
+          "extracted_answer": "S-01",
+          "ground_truth_display": "S-01",
+          "correct": true,
+          "error_type": null,
+          "error_message": null,
+          "latency_ms": 311.83,
+          "simulated": true,
+          "created_at": "2026-12-03T19:21:13.325166Z"
+        }
+      ]
+    }
+  ],
+  "failure_taxonomy": {
+    "path_tracing_error": "Multi-hop path tracing / reachability error",
+    "fault_isolation_error": "Fault isolation / valve identification error",
+    "off_by_one_count": "Incident-edge counting error (off by one)",
+    "counting_error": "Incident-edge counting error",
+    "compliance_mismatch": "Compliance / instrument mapping error",
+    "answer_format_failure": "Answer format / refusal",
+    "provider_or_timeout": "Provider failure or timeout",
+    "unknown_error": "Unclassified failure"
+  }
+}

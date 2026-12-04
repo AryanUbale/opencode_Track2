@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Deterministic P&ID visual reasoning task factory, mutation lab and VLM benchmark arena.">
+  <title>P&amp;ID Visual Task Factory</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span>P&amp;ID</span>
+          <i></i>
+        </div>
+        <div class="brand-copy">
+          <h1>Visual Task Factory</h1>
+          <p>Innodata Track 2 &middot; deterministic schematic reasoning</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="system-pill" class="system-pill"><i></i> connecting</span>
+        <button id="refresh-all" class="ghost-btn" type="button" title="Reload tasks, providers and results">Refresh</button>
+        <button id="theme-toggle" class="theme-toggle" type="button" title="Toggle theme" aria-label="Toggle light/dark theme"></button>
+        <a class="ghost-btn" href="/docs" target="_blank" rel="noreferrer">API docs</a>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Studio sections">
+      <button class="tab-btn" type="button" role="tab" data-tab="factory" aria-selected="true">
+        <span class="tab-index">01</span> Task Factory
+      </button>
+      <button class="tab-btn" type="button" role="tab" data-tab="validation" aria-selected="false">
+        <span class="tab-index">02</span> Validation &amp; Mutation Lab
+      </button>
+      <button class="tab-btn" type="button" role="tab" data-tab="arena" aria-selected="false">
+        <span class="tab-index">03</span> Live VLM Arena
+      </button>
+      <button class="tab-btn" type="button" role="tab" data-tab="findings" aria-selected="false">
+        <span class="tab-index">04</span> Findings &amp; Failures
+      </button>
+    </nav>
+
+    <main>
+      <!-- ============================ TAB 01 ============================ -->
+      <section id="tab-factory" class="tab-panel active" role="tabpanel" aria-label="Task Factory">
+        <div class="workspace-grid">
+          <aside class="panel control-panel">
+            <div class="panel-head">
+              <h2>Generation controls</h2>
+              <span class="micro-label">PROCEDURAL</span>
+            </div>
+            <form id="generate-form" autocomplete="off">
+              <label class="field">
+                <span>Worlds</span>
+                <input id="gen-worlds" type="number" min="1" max="20" step="1" value="2" required>
+              </label>
+              <label class="field">
+                <span>Difficulty tier</span>
+                <select id="gen-difficulty">
+                  <option value="clean">Clean</option>
+                  <option value="cluttered">Cluttered</option>
+                  <option value="degraded_scan">Degraded scan</option>
+                  <option value="mixed" selected>Mixed (rotating)</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Seed</span>
+                <input id="gen-seed" type="number" min="0" step="1" placeholder="random if empty">
+                <small>Seeded worlds render byte-identical schematics.</small>
+              </label>
+              <fieldset class="field task-types">
+                <legend>Task types per world</legend>
+                <label><input type="checkbox" name="task-type" value="flow_reachability" checked> Flow reachability</label>
+                <label><input type="checkbox" name="task-type" value="fault_isolation" checked> Fault isolation</label>
+                <label><input type="checkbox" name="task-type" value="conditional_counting" checked> Conditional counting</label>
+                <label><input type="checkbox" name="task-type" value="compliance_check" checked> Compliance check</label>
+              </fieldset>
+              <button id="generate-btn" class="primary-btn wide" type="submit">Generate batch</button>
+            </form>
+            <div id="factory-meta" class="meta-block">
+              <p class="meta-title">No batch in this session</p>
+              <p>Every generated task is symbolically re-solved and mutation-checked before it is persisted. Two reachability tasks (YES + NO) are compiled per world.</p>
+            </div>
+            <div class="hint-card">
+              <span class="hint-dot"></span>
+              <p>Rendering is CPU-bound Pillow work and is offloaded with <code>asyncio.to_thread</code> at the API boundary.</p>
+            </div>
+          </aside>
+
+          <section class="panel gallery-panel">
+            <div class="panel-head">
+              <h2>Task gallery</h2>
+              <div class="gallery-tools">
+                <select id="gallery-difficulty" class="minimal-select" aria-label="Filter difficulty">
+                  <option value="">All tiers</option>
+                  <option value="clean">Clean</option>
+                  <option value="cluttered">Cluttered</option>
+                  <option value="degraded_scan">Degraded scan</option>
+                </select>
+                <select id="gallery-type" class="minimal-select" aria-label="Filter task type">
+                  <option value="">All task types</option>
+                  <option value="flow_reachability">Flow reachability</option>
+                  <option value="fault_isolation">Fault isolation</option>
+                  <option value="conditional_counting">Conditional counting</option>
+                  <option value="compliance_check">Compliance check</option>
+                </select>
+                <button id="gallery-refresh" class="icon-btn" type="button" title="Reload gallery" aria-label="Reload gallery">&#8635;</button>
+              </div>
+            </div>
+            <div id="gallery-count" class="gallery-count">Loading tasks&hellip;</div>
+            <div id="task-gallery" class="task-grid">
+              <div class="empty-state wide-empty">
+                <div class="empty-glyph">&#9673;</div>
+                <p>No tasks loaded yet. Generate a batch to populate the factory floor.</p>
+              </div>
+            </div>
+            <div class="pager">
+              <button id="gallery-prev" class="ghost-btn small" type="button">&larr; Prev</button>
+              <span id="gallery-range" class="micro-label">0 of 0</span>
+              <button id="gallery-next" class="ghost-btn small" type="button">Next &rarr;</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============================ TAB 02 ============================ -->
+      <section id="tab-validation" class="tab-panel" role="tabpanel" aria-label="Validation and Mutation Lab">
+        <div class="workspace-grid validation-grid">
+          <aside class="panel audit-queue">
+            <div class="panel-head">
+              <h2>Audit queue</h2>
+              <span class="micro-label">DETERMINISTIC</span>
+            </div>
+            <label class="field">
+              <span>Task</span>
+              <select id="validation-task"><option value="">Select a task&hellip;</option></select>
+            </label>
+            <button id="validation-run" class="primary-btn wide" type="button">Run mutation test</button>
+            <p class="fine-print">Re-solves the answer symbolically, verifies the stored PNG hash, flips one valve, re-renders, and proves the stale answer is rejected.</p>
+            <div class="divider"></div>
+            <div class="panel-head compact">
+              <h3>Recent audits</h3>
+              <button id="validation-history-refresh" class="icon-btn" type="button" title="Reload audit history" aria-label="Reload audit history">&#8635;</button>
+            </div>
+            <div id="validation-history" class="history-list">
+              <p class="muted small-note">No audits recorded yet.</p>
+            </div>
+          </aside>
+          <section id="validation-output" class="panel validation-output">
+            <div class="empty-state">
+              <div class="empty-glyph">&#9888;</div>
+              <h3>Nothing audited yet</h3>
+              <p>Select a task and run the mutation test. A passing report proves four independent facts: symbolic correctness, image integrity, visible pixel change, and stale-answer invalidation.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============================ TAB 03 ============================ -->
+      <section id="tab-arena" class="tab-panel" role="tabpanel" aria-label="Live VLM Arena">
+        <section class="panel arena-setup">
+          <div class="panel-head">
+            <h2>Live VLM Arena</h2>
+            <span class="micro-label">VISION vs BLIND</span>
+          </div>
+          <div id="provider-cards" class="provider-cards"></div>
+          <div class="arena-controls">
+            <label class="field">
+              <span>Provider</span>
+              <select id="arena-provider"></select>
+            </label>
+            <label class="field">
+              <span>Model override</span>
+              <input id="arena-model" type="text" placeholder="" spellcheck="false">
+            </label>
+            <label class="field" id="arena-key-wrap">
+              <span>API key <em>session only</em></span>
+              <input id="arena-key" type="password" placeholder="paste key for this run" spellcheck="false" autocomplete="off">
+              <small id="arena-key-hint">Keys are sent in a request header and never logged.</small>
+            </label>
+            <div class="field">
+              <span>Modes</span>
+              <div class="segmented">
+                <label class="seg"><input id="mode-vision" type="checkbox" checked> Vision</label>
+                <label class="seg"><input id="mode-blind" type="checkbox" checked> Blind</label>
+              </div>
+            </div>
+            <label class="field">
+              <span>Task scope</span>
+              <select id="arena-scope">
+                <option value="batch">Latest batch</option>
+                <option value="all">All tasks</option>
+                <option value="manual">Pick manually</option>
+              </select>
+            </label>
+            <div class="field">
+              <span>&nbsp;</span>
+              <button id="arena-run" class="primary-btn wide" type="button">Run benchmark</button>
+            </div>
+          </div>
+          <div id="arena-manual" class="manual-picker hidden">
+            <div class="manual-head">
+              <strong>Manual selection</strong>
+              <span id="arena-scope-count" class="micro-label">0 selected</span>
+            </div>
+            <div id="arena-manual-list" class="manual-list"></div>
+          </div>
+          <p class="fine-print">Blind mode sends text only. The offline simulator is deterministic and tier-aware; its scores are illustrative and labeled <strong>SIMULATED</strong> everywhere. Judging always uses the symbolic grader, never an LLM.</p>
+          <div id="arena-progress" class="arena-progress hidden"></div>
+        </section>
+        <div id="arena-results">
+          <div class="empty-state panel">
+            <div class="empty-glyph">&#9678;</div>
+            <h3>No benchmark runs in this session</h3>
+            <p>Run the offline simulator for a keyless demo, or configure a provider key. Vision and blind modes share the same tasks and grader, so the delta isolates visual access.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ TAB 04 ============================ -->
+      <section id="tab-findings" class="tab-panel" role="tabpanel" aria-label="Findings and Failure Explorer">
+        <section class="panel findings-controls">
+          <div class="panel-head">
+            <h2>Findings &amp; failure explorer</h2>
+            <span class="micro-label">PERSISTED RUNS</span>
+          </div>
+          <div class="findings-filter-row">
+            <label class="field">
+              <span>Provider</span>
+              <select id="findings-provider"><option value="">All providers</option></select>
+            </label>
+            <label class="field">
+              <span>Mode</span>
+              <select id="findings-mode">
+                <option value="">Both modes</option>
+                <option value="vision">Vision</option>
+                <option value="blind">Blind</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Difficulty</span>
+              <select id="findings-difficulty">
+                <option value="">All tiers</option>
+                <option value="clean">Clean</option>
+                <option value="cluttered">Cluttered</option>
+                <option value="degraded_scan">Degraded scan</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Task type</span>
+              <select id="findings-task-type">
+                <option value="">All types</option>
+                <option value="flow_reachability">Flow reachability</option>
+                <option value="fault_isolation">Fault isolation</option>
+                <option value="conditional_counting">Conditional counting</option>
+                <option value="compliance_check">Compliance check</option>
+              </select>
+            </label>
+            <div class="field button-field">
+              <span>&nbsp;</span>
+              <div class="inline-buttons">
+                <button id="findings-refresh" class="primary-btn" type="button">Apply</button>
+                <button id="findings-export" class="ghost-btn" type="button" disabled>Export CSV</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div id="findings-kpis" class="kpi-grid"></div>
+        <div id="findings-insights" class="insight-grid"></div>
+
+        <div class="findings-split">
+          <section class="panel chart-panel">
+            <div class="panel-head">
+              <h3>Accuracy by task type</h3>
+              <span id="findings-sample" class="micro-label"></span>
+            </div>
+            <div id="findings-by-type" class="bar-chart"></div>
+          </section>
+          <section class="panel chart-panel">
+            <div class="panel-head">
+              <h3>Failure taxonomy</h3>
+              <span class="micro-label">WRONG + ERRORED</span>
+            </div>
+            <div id="findings-failures" class="bar-chart failure-chart"></div>
+          </section>
+        </div>
+
+        <section class="panel table-panel">
+          <div class="panel-head">
+            <h3>Response ledger</h3>
+            <span id="findings-total" class="micro-label"></span>
+          </div>
+          <div id="findings-table-wrap" class="table-wrap">
+            <p class="muted">No evaluations recorded yet. Run the arena or the headless pipeline.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Deterministic ground truth</span><i></i>
+      <span>No LLM-as-judge</span><i></i>
+      <span>Mutation-tested</span><i></i>
+      <span>Blind baseline included</span>
+    </footer>
+  </div>
+
+  <!-- Task detail modal -->
+  <div id="task-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Task inspection">
+    <div class="modal-card">
+      <header class="modal-head">
+        <div>
+          <span class="micro-label">TASK INSPECTION</span>
+          <h2 id="task-modal-title">Task</h2>
+        </div>
+        <button id="task-modal-close" class="icon-btn large" type="button" aria-label="Close">&#10005;</button>
+      </header>
+      <div id="task-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Image lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" class="icon-btn large" type="button" aria-label="Close image">&#10005;</button>
+    <img id="lightbox-img" src="" alt="Expanded schematic">
+    <p class="lightbox-caption">Click anywhere to close</p>
+  </div>
+
+  <div id="toasts" class="toast-stack" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+  "validation_id": "val_1796323062_d67700d1",
+  "task_id": "task_b20261203T183739Z_1656a3_004",
+  "verdict": "pass",
+  "checks": [
+    {
+      "name": "symbolic_ground_truth",
+      "passed": true,
+      "detail": "stored=3; recomputed=3"
+    },
+    {
+      "name": "image_integrity",
+      "passed": true,
+      "detail": "sha256=90bc70c916487512... expected=90bc70c916487512..."
+    },
+    {
+      "name": "image_decodable",
+      "passed": true,
+      "detail": "1600x1000 RGB PNG"
+    },
+    {
+      "name": "world_artifact_consistency",
+      "passed": true,
+      "detail": "embedded task world matches stored world artifact"
+    },
+    {
+      "name": "mutation_pixel_hash",
+      "passed": true,
+      "detail": "90bc70c916487512... -> f1049ade08afa010..."
+    },
+    {
+      "name": "mutation_visual_delta",
+      "passed": true,
+      "detail": "0.073% of pixels changed (>0.02% required)"
+    },
+    {
+      "name": "mutation_region_localized",
+      "passed": true,
+      "detail": "1164 changed pixels around mutated valve V-02"
+    },
+    {
+      "name": "stale_answer_rejected",
+      "passed": true,
+      "detail": "stale 3 -> mutated answer 4"
+    },
+    {
+      "name": "mutation_answer_changing",
+      "passed": true,
+      "detail": "3 is invalidated by flipping V-02 closed -> open"
+    }
+  ],
+  "mutation": {
+    "valve_id": "V-02",
+    "from_state": "closed",
+    "to_state": "open",
+    "description": "Flipped valve V-02 closed -> open; re-rendered and re-graded",
+    "sha256_before": "90bc70c916487512edf77b5339bfe8c153f4268f1c3a8d537dc743e358a8fc15",
+    "sha256_after": "f1049ade08afa0108bfe72cdbe0fbdbe7f8d9f1849ee658ec3dbf5a152bf7a9c",
+    "pixels_changed_ratio": 0.000727,
+    "mutated_image_path": "mutants/task_b20261203T183739Z_1656a3_004_V-02_open.png",
+    "mutated_image_url": "/artifacts/mutants/task_b20261203T183739Z_1656a3_004_V-02_open.png",
+    "answer_before": {
+      "kind": "integer",
+      "value": 3,
+      "display": "3"
+    },
+    "answer_after": {
+      "kind": "integer",
+      "value": 4,
+      "display": "4"
+    },
+    "stale_answer_still_valid": false
+  },
+  "recomputed_answer": {
+    "kind": "integer",
+    "value": 3,
+    "display": "3"
+  },
+  "duration_ms": 172.08,
+  "created_at": "2026-12-03T18:37:42.804111Z"
+}
