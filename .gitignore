@@ -6,7 +6,14 @@ venv/
 .env
 .pytest_cache/
 .ruff_cache/
-outputs/
-!outputs/.gitkeep
+outputs*/
+!outputs*/.gitkeep
+samples/
 *.log
 .DS_Store
+*.png
+*.json
+*.csv
+*.jsonl
+*.db
+*.sqlite
